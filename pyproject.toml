@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tend-council"
+version = "0.1.0"
+description = "Conselho de IA: quatro mentalidades debatem a sua proposta e devolvem um veredito."
+readme = "README.md"
+requires-python = ">=3.9"
+
+[project.scripts]
+tend = "tend.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["tend*"]
